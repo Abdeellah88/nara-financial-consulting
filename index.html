@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NARA Financial Consulting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a, #1d4ed8);
+      color: white;
+      padding: 80px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 60px;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: #facc15;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 50px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: #dbeafe;
+      margin-bottom: 30px;
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+      margin-right: 15px;
+    }
+
+    .btn-primary {
+      background: #facc15;
+      color: #111827;
+    }
+
+    .btn-primary:hover {
+      background: #fde047;
+    }
+
+    .btn-secondary {
+      border: 2px solid white;
+      color: white;
+    }
+
+    .btn-secondary:hover {
+      background: white;
+      color: #1d4ed8;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .card h2 {
+      color: #facc15;
+      font-size: 40px;
+    }
+
+    section {
+      padding: 90px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h2 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .section-title p {
+      color: #6b7280;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+      color: #4b5563;
+      font-size: 18px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .service-box {
+      background: white;
+      padding: 35px;
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transition: 0.3s ease;
+    }
+
+    .service-box:hover {
+      transform: translateY(-8px);
+    }
+
+    .service-icon {
+      width: 60px;
+      height: 60px;
+      background: #dbeafe;
+      border-radius: 18px;
+      margin-bottom: 20px;
+    }
+
+    .service-box h3 {
+      margin-bottom: 15px;
+      font-size: 24px;
+    }
+
+    .cta {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      border-radius: 30px;
+      padding: 70px 30px;
+    }
+
+    .cta h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .cta p {
+      color: #cbd5e1;
+      max-width: 700px;
+      margin: auto auto 35px;
+    }
+
+    footer {
+      background: #020617;
+      color: #94a3b8;
+      padding: 60px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+    }
+
+    footer h3,
+    footer h4 {
+      color: white;
+      margin-bottom: 15px;
+    }
+
+    .copyright {
+      border-top: 1px solid #1e293b;
+      margin-top: 40px;
+      padding-top: 20px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media(max-width:768px){
+      .hero h1 {
+        font-size: 40px;
+      }
+
+      .cta h2 {
+        font-size: 32px;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+
+    <nav>
+      <div class="logo">NARA <span>Finance</span></div>
+    </nav>
+
+    <div class="hero">
+      <div>
+        <h1>Konsultan Keuangan Profesional untuk Bisnis Modern</h1>
+
+        <p>
+          Membantu perusahaan berkembang melalui strategi keuangan,
+          cashflow management, perpajakan, dan konsultasi bisnis.
+        </p>
+
+        <a href="https://wa.me/628388001459" class="btn btn-primary">Hubungi Kami</a>
+        <a href="#services" class="btn btn-secondary">Layanan</a>
+      </div>
+
+      <div class="stats">
+        <div class="card">
+          <h2>10+</h2>
+          <p>Tahun Pengalaman</p>
+        </div>
+
+        <div class="card">
+          <h2>500+</h2>
+          <p>Client Ditangani</p>
+        </div>
+
+        <div class="card">
+          <h2>98%</h2>
+          <p>Kepuasan Client</p>
+        </div>
+
+        <div class="card">
+          <h2>24/7</h2>
+          <p>Support Team</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<section>
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Tentang Kami</h2>
+    </div>
+
+    <div class="about">
+      NARA Financial Consulting hadir untuk membantu perusahaan dan individu
+      dalam mengelola keuangan secara profesional, efisien, dan terukur.
+      Kami percaya bahwa strategi finansial yang tepat adalah fondasi utama
+      pertumbuhan bisnis jangka panjang.
+    </div>
+
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Layanan Kami</h2>
+      <p>Solusi finansial lengkap untuk kebutuhan bisnis Anda.</p>
+    </div>
+
+    <div class="services">
+
+      <div class="service-box">
+        <div class="service-icon"></div>
+        <h3>Financial Planning</h3>
+        <p>Perencanaan keuangan strategis untuk perusahaan dan individu.</p>
+      </div>
+
+      <div class="service-box">
+        <div class="service-icon"></div>
+        <h3>Tax & Compliance</h3>
+        <p>Pendampingan perpajakan dan kepatuhan finansial perusahaan.</p>
+      </div>
+
+      <div class="service-box">
+        <div class="service-icon"></div>
+        <h3>Business Advisory</h3>
+        <p>Konsultasi strategi pengembangan bisnis berkelanjutan.</p>
+      </div>
+
+      <div class="service-box">
+        <div class="service-icon"></div>
+        <h3>Cashflow Management</h3>
+        <p>Optimalisasi arus kas untuk meningkatkan stabilitas perusahaan.</p>
+      </div>
+
+      <div class="service-box">
+        <div class="service-icon"></div>
+        <h3>Investment Consulting</h3>
+        <p>Konsultasi investasi untuk pertumbuhan aset jangka panjang.</p>
+      </div>
+
+      <div class="service-box">
+        <div class="service-icon"></div>
+        <h3>Financial Report Review</h3>
+        <p>Analisa dan evaluasi laporan keuangan secara profesional.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="cta">
+      <h2>Siap Mengembangkan Bisnis Anda?</h2>
+
+      <p>
+        Tim profesional kami siap membantu perusahaan Anda
+        dengan solusi keuangan yang efektif dan terukur.
+      </p>
+
+      <a href="https://wa.me/628388001459" class="btn btn-primary">
+        Konsultasi Sekarang
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <h3>NARA Finance</h3>
+        <p>
+          Partner terpercaya untuk solusi konsultasi keuangan dan pengembangan bisnis.
+        </p>
+      </div>
+
+      <div>
+        <h4>Kontak</h4>
+        <p>Email: info@narafinance.com</p>
+        <p>WhatsApp: +62 838-8001-459</p>
+      </div>
+
+      <div>
+        <h4>Alamat</h4>
+        <p>Jakarta, Indonesia</p>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 NARA Financial Consulting. All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
+
